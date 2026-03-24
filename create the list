@@ -1,0 +1,41 @@
+# Creating a list
+fruits = ["apple", "banana", "mango", "orange"]
+
+# Accessing items
+print(fruits[0])   # apple
+print(fruits[1])   # banana
+print(fruits[-1])  # orange (last item)
+
+# Length of list
+print(len(fruits))  # 4
+
+# Adding item
+fruits.append("grapes")
+
+# Removing item
+fruits.remove("banana")
+
+# Looping through list
+for fruit in fruits:
+    print(fruit)
+```
+
+---
+
+## 🎯 Your First Practice Problem:
+
+### Problem 1 — Easy ⭐
+
+**Write a Python program to:**
+1. Create a list of **5 student names**
+2. Print the **first name**
+3. Print the **last name**
+4. Print the **total number** of students
+
+---
+
+### Example Output:
+```
+First Student: Lakshmi
+Last Student: Priya
+Total Students: 5
